@@ -2,7 +2,7 @@
 
 
 /**
- * insertion_sort_list - sorts a doubly linked list of integers in ascending order
+ * insertion_sort_list - sorts a doubly linked list of integers
  *                       using the Insertion sort algorithm
  * @list: a pointer to the head of the doubly linked list
  *
