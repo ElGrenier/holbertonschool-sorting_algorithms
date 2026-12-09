@@ -40,7 +40,7 @@ ssize_t lomuto(int *array, ssize_t low, ssize_t high, size_t size)
 			i++;
 		}
 	}
-	if (i != high)
+	if (array[i] != array[high])
 	{
 		swap_ints(&array[i], &array[high]);
 		print_array(array, size);
