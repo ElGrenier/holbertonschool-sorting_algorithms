@@ -12,7 +12,6 @@ void insertion_sort_list(listint_t **list)
 {
 	listint_t *current, *next_node, *left;
 
-
 	if (list == NULL || *list == NULL || (*list)->next == NULL)
 		return;
 
@@ -26,7 +25,7 @@ void insertion_sort_list(listint_t **list)
 		while (current->prev != NULL && current->prev->n > current->n)
 		{
 			left = current->prev;
-			/* Swap the nodes */
+
 			if (left->prev != NULL)
 				left->prev->next = current;
 			current->prev = left->prev;
@@ -37,6 +36,9 @@ void insertion_sort_list(listint_t **list)
 
 			current->next = left;
 			left->prev = current;
+
+			if (current->prev == NULL)
+				*list = current;
 
 			print_list(*list);
 		}
